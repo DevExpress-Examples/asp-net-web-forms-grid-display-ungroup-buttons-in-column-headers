@@ -35,7 +35,7 @@ Partial Public Class _Default
 	Private Class MyTemplate
 		Implements ITemplate
 
-		Public Sub InstantiateIn(ByVal container As Control)
+		Public Sub InstantiateIn(ByVal container As Control) Implements ITemplate.InstantiateIn
 			Dim gridContainer As GridViewHeaderTemplateContainer = CType(container, GridViewHeaderTemplateContainer)
 			Dim fieldName As String = (TryCast(gridContainer.Column, GridViewDataColumn)).FieldName
 
